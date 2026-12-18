@@ -64,3 +64,7 @@ The first time you compare a build, the tool reads the whole disc, which takes a
 The file formats were worked out with help from the published Area 51 source code at [ProjectDreamland/area51](https://github.com/ProjectDreamland/area51).
 
 This is an unofficial fan project, not connected to the makers or owners of Area 51.
+
+## License
+
+The tool's code is under the [MIT License](LICENSE). It does not cover Area 51 itself or the game content shown in the screenshots.
