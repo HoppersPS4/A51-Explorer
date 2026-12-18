@@ -1,0 +1,10 @@
+# personal build list and generated indexes
+builds.json*
+cache/
+
+# local test and research scripts
+dev/
+
+__pycache__/
+*.pyc
+.venv/
